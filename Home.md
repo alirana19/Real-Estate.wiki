@@ -18,7 +18,7 @@ Because of less interest and decrease inside the expenses, it's a wonderful oppo
 **Is it a great Time to Invest Property in Pakistan?**
 
 Pakistan resources could be a decent probability for some Islamic Republic of Pakistanis to conjecture, fundamentally after they have an adequate number of investment funds and wish cash. in any case such saving is semi long-lasting, and individuals World Health Organization don't sell their property are as yet anticipating a worth spike.
-Islamabad is that the most secure town for resources interest in Islamic Republic of Pakistan. it's one in every one of the principal wonderful and engaging capitals of the planet. public capital has different venture amazing open doors [Blue World City](https://estateland.com.pk/project/blue-world-city/) like amplification of public capital expressway and Rawalpindi circumferential. New modern zones, lodging social orders, and schooling urban communities on the 38-kilometer long circumferential are to be laid out. Likewise, the growth of the sign free roadway can carry financial cost to many lodging comes.
+Islamabad is that the most secure town for resources interest in Islamic Republic of Pakistan. it's one in every one of the principal wonderful and engaging capitals of the planet. public capital has different venture amazing open doors [Blue World City Sports Valley](https://estateland.com.pk/project/blue-world-city/) like amplification of public capital expressway and Rawalpindi circumferential. New modern zones, lodging social orders, and schooling urban communities on the 38-kilometer long circumferential are to be laid out. Likewise, the growth of the sign free roadway can carry financial cost to many lodging comes.
 
 **Land Career in Pakistan?**
 
